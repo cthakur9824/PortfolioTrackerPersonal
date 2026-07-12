@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio Intelligence",
+  "description": "Bloomberg-style personal portfolio tracker and fundamental analysis agent with daily automated Slack notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
